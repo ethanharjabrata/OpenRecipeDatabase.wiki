@@ -5,7 +5,7 @@ Welcome to the OpenRecipeDatabase wiki!
 * Get Recipe by Name
 * [Get Recipe by Ingredient](https://github.com/ethanharjabrata/OpenRecipeDatabase/wiki/Getting-Recipes-by-Ingredient)
 # Phase 2: 
-* Ingredient Normalization
+* [Ingredient Normalization](https://github.com/ethanharjabrata/OpenRecipeDatabase/wiki/Ingredient-Normalization)
 * Unit Handling
 * Update Recipes table to have recipe metadata
 * Filter Recipe by Tag
