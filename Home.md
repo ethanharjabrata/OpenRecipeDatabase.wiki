@@ -1,16 +1,16 @@
 Welcome to the OpenRecipeDatabase wiki!
-# Core Functionality **INCOMPLETE**
+# Core Functionality: **INCOMPLETE**
 * CRUD User
 * CUD Recipes
 * Get Recipe by Name
 * Get Recipe by Ingredient
-# Phase 2
+# Phase 2: 
 * Ingredient Normalization
 * Unit Handling
 * Update Recipes table to have recipe metadata
 * Filter Recipe by Tag
 * Bulk Import 
 * Rating system
-# At some point, possibly .....
+# At some point, possibly? : 
 * API access for bulk download?
 * Dealing with Race Conditions
