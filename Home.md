@@ -7,8 +7,8 @@ Welcome to the OpenRecipeDatabase wiki!
 * [Get Recipe by Ingredient](https://github.com/ethanharjabrata/OpenRecipeDatabase/wiki/Getting-Recipes-by-Ingredient)
 # Phase 2: 
 * [Ingredient Normalization](https://github.com/ethanharjabrata/OpenRecipeDatabase/wiki/Ingredient-Normalization)
-* Unit Handling
-* Update Recipes table to have recipe metadata
+* [Unit Handling](https://github.com/ethanharjabrata/OpenRecipeDatabase/wiki/Unit-Handling)
+* Update Recipes table to have recipe metadata like gluten free etc
 * Filter Recipe by Tag
 * Bulk Import 
 * Rating system
