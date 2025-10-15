@@ -2,7 +2,7 @@ Welcome to the OpenRecipeDatabase wiki!
 # Core Functionality: **INCOMPLETE**
 * CRUD User
 * Delete Recipes
-* Create/Update Recipes
+* [Create/Update Recipes](https://github.com/ethanharjabrata/OpenRecipeDatabase/wiki/Create-Update-Recipes)
 * Get Recipe by Name
 * [Get Recipe by Ingredient](https://github.com/ethanharjabrata/OpenRecipeDatabase/wiki/Getting-Recipes-by-Ingredient)
 # Phase 2: 
